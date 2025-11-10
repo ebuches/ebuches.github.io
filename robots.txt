@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: 
+
+Sitemap: https://ebuches.github.io/ebuches/sitemap.txt
